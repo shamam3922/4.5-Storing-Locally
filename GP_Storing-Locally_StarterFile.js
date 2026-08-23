@@ -56,7 +56,33 @@ const defaultProducts = [{
 		stock: 0,
 		image: "images/NebulaOrb.png",
 		description: "Galaxy-inspired decorative glass orb."
-	}
+	},
+	{
+    	id: 7,
+    	name: "Lunar Glass Tower",
+    	price: 110,
+    	stock: 3,
+    	image: "images/LunarGlassTower.png",
+    	description: "Tall moonlit glass sculpture with reflective silver accents."
+     },
+     {
+    	id: 8,
+    	name: "Emberlight Sconce",
+    	price: 85,
+   	 	stock: 6,
+    	image: "images/EmberlightSconce.png",
+   		description: "Wall-mounted glass sconce that casts warm ember-like patterns."
+	 },
+	 {
+    	id: 9,
+   		 name: "Celestial Prism",
+   		 price: 150,
+   		 stock: 2,
+   		 image: "images/CelestialPrism.png",
+    	description: "Multi-faceted prism artwork that refracts light into vivid colors."
+	 }
+				 
+						 
 ];
 
 /* =========================================
